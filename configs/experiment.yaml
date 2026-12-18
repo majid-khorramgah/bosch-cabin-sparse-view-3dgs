@@ -1,0 +1,23 @@
+project: bosch-cabin-3dgs
+
+dataset:
+  name: drive_and_act
+  modality: RGB
+  data_root: data/processed
+
+experiment:
+  name: baseline_sparse_view
+  training_views: 3
+  test_views: 1
+  image_width: null
+  image_height: null
+
+model:
+  framework: nerfstudio
+  method: splatfacto
+
+evaluation:
+  metrics:
+    - PSNR
+    - SSIM
+    - LPIPS
